@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny Days 🌈</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Trebuchet MS', cursive, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            animation: bounce 2s infinite;
+        }
+
+        h1 {
+            font-size: 3.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .container {
+            background: white;
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 600px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .card {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 3px solid #ff9a76;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .card h2 {
+            color: #d94e3f;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+
+        .card p {
+            color: #5a3a3a;
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+
+        .emoji {
+            font-size: 2em;
+            margin-right: 10px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        .stars {
+            font-size: 2em;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        footer {
+            color: white;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .rainbow-text {
+            background: linear-gradient(90deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>✨ Sunny Days ✨</h1>
+        <p class="subtitle">Welcome to a happy place! 🌟</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2><span class="emoji">🌈</span>About This Site</h2>
+            <p>Welcome to our cute little corner of the internet! This is a place where happiness blooms and smiles are contagious. Feel free to explore, have fun, and spread joy wherever you go!</p>
+        </div>
+
+        <div class="stars">⭐ ✨ 🌟 ✨ ⭐</div>
+
+        <div class="card">
+            <h2><span class="emoji">🎨</span>Why We Love Cute Things</h2>
+            <p>Cute things bring warmth to our hearts! They remind us to appreciate the little joys in life—a smile, a kind word, or simply enjoying a beautiful day. Life is more fun when we celebrate what makes us happy!</p>
+        </div>
+
+        <div class="card">
+            <h2><span class="emoji">💝</span>Spread the Love</h2>
+            <p>Remember to be kind to yourself and others today! Share your happiness, send a smile to someone, and make the world a little bit brighter. You deserve all the good things! 🎉</p>
+        </div>
+
+        <div class="stars">🌻 🌸 🌺 🌸 🌻</div>
+
+        <div class="button-group">
+            <button onclick="showMessage()">Click Me! 💫</button>
+            <button onclick="changeColor()">Change Mood 🎨</button>
+            <button onclick="showSurprise()">Surprise! 🎁</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Made with 💖 and lots of love • © 2026 Sunny Days</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert('You made the right choice! 🌈 You are absolutely amazing! ✨');
+        }
+
+        function changeColor() {
+            const colors = [
+                'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
+                'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
+                'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
+                'linear-gradient(135deg, #fa709a 0%, #fee140 100%)'
+            ];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.body.style.background = randomColor;
+        }
+
+        function showSurprise() {
+            const surprises = [
+                '🎉 You are awesome!',
+                '🌟 Keep smiling!',
+                '💝 You deserve the best!',
+                '🦋 Spread your wings!',
+                '🌈 Life is beautiful!',
+                '✨ You are special!',
+                '🎊 Have an amazing day!'
+            ];
+            const randomSurprise = surprises[Math.floor(Math.random() * surprises.length)];
+            alert(randomSurprise);
+        }
+    </script>
+</body>
+</html>
+
